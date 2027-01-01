@@ -105,4 +105,5 @@ def image_classifire(image_path: str):
     return scores.probabilities
 
 if __name__ == "__main__":
-    folder_walker("C:/Users/cohun/Documents/projects/Asset_scanner/Gladihoppers")
+    import sys
+    folder_walker(sys.argv[1] if len(sys.argv) > 1 else "Gladihoppers")
